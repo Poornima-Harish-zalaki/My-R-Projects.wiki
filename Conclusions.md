@@ -1,0 +1,1 @@
+The visualizations clearly states that hygiene products like handwash has more demand and the store owner should focus more on such products. Next category products when are more demanding are baby care products. 
